@@ -1,0 +1,40 @@
+---
+const cvUrl = '/cv/Chris_Haupt_CV_2026.pdf';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#f3f1e8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Page not found — Chris Haupt</title>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">404 · Page not found</p>
+      <h1>That page<br />isn’t here<span>.</span></h1>
+      <p class="copy">The link may be old, or the address may be mistyped.</p>
+      <div class="links">
+        <a class="home" href="/">Back to the homepage <span aria-hidden="true">↗</span></a>
+        <a href={cvUrl}>View Chris’s CV</a>
+      </div>
+    </main>
+  </body>
+</html>
+
+<style>
+  :global(*) { box-sizing: border-box; }
+  :global(body) { --paper: #f3f1e8; --ink: #1d2924; --muted: #59645f; --accent: #28684f; margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; background: var(--paper); color: var(--ink); font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+  main { width: min(660px, 100%); }
+  .eyebrow { color: var(--muted); font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+  h1 { margin: 28px 0 16px; font-family: Georgia, serif; font-size: clamp(4rem, 11vw, 7rem); font-weight: 400; letter-spacing: -.06em; line-height: .9; }
+  h1 span { color: var(--accent); }
+  .copy { color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 32px; }
+  a { color: var(--accent); font-size: .85rem; font-weight: 600; }
+  a:focus-visible { outline: 3px solid #a34a2e; outline-offset: 4px; }
+  .home { padding: 12px 15px; background: var(--accent); color: white; text-decoration: none; }
+</style>

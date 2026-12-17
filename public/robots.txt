@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portfolio.thinkdrops.co.uk/sitemap.xml
